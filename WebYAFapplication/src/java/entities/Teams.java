@@ -4,6 +4,7 @@
  */
 package entities;
 
+import jakarta.json.bind.annotation.JsonbTransient;
 import jakarta.persistence.Basic;
 import jakarta.persistence.CascadeType;
 import jakarta.persistence.Column;
@@ -140,6 +141,7 @@ public class Teams implements Serializable {
     }
 
     @XmlTransient
+     @JsonbTransient
     public List<Players> getPlayersList() {
         return playersList;
     }
@@ -149,6 +151,7 @@ public class Teams implements Serializable {
     }
 
     @XmlTransient
+     @JsonbTransient
     public List<Matches> getMatchesList() {
         return matchesList;
     }
@@ -158,6 +161,7 @@ public class Teams implements Serializable {
     }
 
     @XmlTransient
+    @JsonbTransient
     public List<Matches> getMatchesList1() {
         return matchesList1;
     }
