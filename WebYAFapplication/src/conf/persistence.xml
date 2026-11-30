@@ -26,7 +26,7 @@
             -->
             <property name="hibernate.transaction.jta.platform" value="org.hibernate.service.jta.platform.internal.SunOneJtaPlatform"/>
             <!-- DB Catalog and Action -->
-            <property name="hibernate.default_catalog" value="signdb"/>
+            <property name="hibernate.default_catalog" value="football_league_db"/>
             <property name="jakarta.persistence.schema-generation.database.action" value="none"/>
         </properties>
 </persistence-unit>

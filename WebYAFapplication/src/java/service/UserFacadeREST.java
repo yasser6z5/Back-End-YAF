@@ -11,7 +11,6 @@ import jakarta.persistence.PersistenceContext;
 import jakarta.ws.rs.Consumes;
 import jakarta.ws.rs.DELETE;
 import jakarta.ws.rs.GET;
-import jakarta.ws.rs.InternalServerErrorException;
 import jakarta.ws.rs.POST;
 import jakarta.ws.rs.PUT;
 import jakarta.ws.rs.Path;
@@ -22,7 +21,7 @@ import java.util.List;
 
 /**
  *
- * @author yasser
+ * @author Godsfavor
  */
 @Stateless
 @Path("entities.user")
@@ -39,12 +38,7 @@ public class UserFacadeREST extends AbstractFacade<User> {
     @Override
     @Consumes({MediaType.APPLICATION_XML, MediaType.APPLICATION_JSON})
     public void create(User entity) {
-        try{   
-            super.create(entity);
-        }catch(Exception e){
-            throw new InternalServerErrorException(e);
-        }
-        
+        super.create(entity);
     }
 
     @PUT
